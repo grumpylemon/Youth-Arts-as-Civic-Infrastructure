@@ -143,7 +143,7 @@
 
     .hero {
       position: relative;
-      min-height: 650px;
+      min-height: 690px;
       overflow: hidden;
       background: var(--dark);
       color: var(--white);
@@ -153,20 +153,17 @@
       content: "";
       position: absolute;
       inset: 0;
-      opacity: 0.36;
+      opacity: 1;
       background:
-        radial-gradient(circle at 74% 26%, rgba(244, 197, 0, 0.24), transparent 28%),
-        radial-gradient(circle at 84% 74%, rgba(50, 214, 210, 0.2), transparent 30%),
-        linear-gradient(90deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.52) 52%, rgba(0, 0, 0, 0.22) 100%),
-        url("https://static.wixstatic.com/media/dc8ff3_84327b3387704b74b543ed853cd8f30d~mv2.jpg/v1/fill/w_1440,h_751,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/dc8ff3_84327b3387704b74b543ed853cd8f30d~mv2.jpg") center right / cover;
-      filter: grayscale(1) contrast(1.08);
+        radial-gradient(circle at 43% 54%, rgba(255, 255, 255, 0.08), transparent 18%),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.92) 48%, rgba(0, 0, 0, 0.78) 100%);
     }
 
     .hero::after {
       content: "";
       position: absolute;
-      right: 8%;
-      bottom: -86px;
+      right: 9%;
+      bottom: -98px;
       width: 210px;
       height: 210px;
       border-radius: 50%;
@@ -178,13 +175,13 @@
       position: relative;
       z-index: 2;
       width: min(100% - 44px, var(--max));
-      min-height: 650px;
+      min-height: 690px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: minmax(0, 0.96fr) minmax(310px, 0.52fr);
-      gap: clamp(36px, 6vw, 90px);
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 0.62fr);
+      gap: clamp(28px, 5vw, 74px);
       align-items: center;
-      padding: 70px 0 82px;
+      padding: 64px 0 84px;
     }
 
     .hero-inner > * {
@@ -202,24 +199,41 @@
 
     h1 {
       max-width: 780px;
-      margin-bottom: 22px;
-      font-size: clamp(4rem, 7.2vw, 7.45rem);
+      margin-bottom: 18px;
+      font-size: clamp(3.35rem, 4.6vw, 5rem);
       font-weight: 900;
+    }
+
+    .hero-label {
+      display: block;
+      margin-bottom: 12px;
+      color: var(--yellow);
+      font-size: 0.92rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .hero-kicker {
+      margin: 0 0 16px;
+      font-size: clamp(1.45rem, 2.4vw, 2.22rem);
+      font-weight: 850;
+      line-height: 1.2;
     }
 
     .hero-summary {
       max-width: 760px;
-      margin: 0 0 28px;
-      font-size: clamp(1.32rem, 2vw, 1.86rem);
+      margin: 0 0 26px;
+      font-size: clamp(1.12rem, 1.45vw, 1.44rem);
       font-weight: 600;
-      line-height: 1.38;
+      line-height: 1.45;
     }
 
     .hero-details {
       display: grid;
       gap: 8px;
       max-width: 780px;
-      margin: 0 0 32px;
+      margin: 0 0 28px;
       color: rgba(255, 255, 255, 0.88);
       font-size: 0.98rem;
       font-weight: 700;
@@ -242,7 +256,7 @@
       align-items: center;
       justify-content: center;
       min-height: 60px;
-      padding: 17px 24px;
+      padding: 15px 22px;
       border: 2px solid var(--yellow);
       background: var(--yellow);
       color: var(--dark);
@@ -252,6 +266,14 @@
       text-decoration: none;
       text-transform: uppercase;
       transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
+    }
+
+    .button small {
+      display: block;
+      margin-top: 5px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: none;
     }
 
     .button:hover,
@@ -278,31 +300,23 @@
       color: var(--dark);
     }
 
-    .hero-card {
+    .hero-visual {
       position: relative;
-      padding: 36px 32px;
-      color: var(--ink);
-      background: var(--white);
-      border-top: 14px solid var(--yellow);
-      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
+      align-self: stretch;
+      min-height: 560px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      overflow: visible;
     }
 
-    .hero-card img {
-      width: 72px;
-      height: 72px;
-      margin-bottom: 24px;
-    }
-
-    .hero-card h2 {
-      margin-bottom: 14px;
-      font-size: 2.15rem;
-      font-weight: 900;
-    }
-
-    .hero-card p {
-      margin: 0;
-      color: var(--muted);
-      font-weight: 650;
+    .hero-visual img {
+      width: min(100%, 520px);
+      max-height: 620px;
+      object-fit: contain;
+      object-position: bottom right;
+      filter: contrast(1.06);
+      opacity: 0.94;
     }
 
     .band {
@@ -353,9 +367,23 @@
     .thesis {
       max-width: 980px;
       margin: 0 auto;
-      font-size: clamp(2.3rem, 4.8vw, 5.4rem);
+      font-size: clamp(2.05rem, 4.2vw, 4.75rem);
       font-weight: 900;
-      text-align: center;
+      text-align: left;
+    }
+
+    .thesis-layout {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: clamp(28px, 5vw, 70px);
+      align-items: center;
+    }
+
+    .thesis-mark {
+      color: var(--white);
+      font-size: clamp(7rem, 12vw, 12rem);
+      font-weight: 900;
+      line-height: 0.72;
     }
 
     .about-grid {
@@ -672,8 +700,9 @@
         grid-template-columns: 1fr;
       }
 
-      .hero-card {
-        max-width: 620px;
+      .hero-visual {
+        min-height: 430px;
+        justify-content: flex-start;
       }
 
       .citation-cell,
@@ -757,8 +786,13 @@
         width: 100%;
       }
 
-      .hero-card {
-        padding: 30px 24px;
+      .hero-visual {
+        min-height: 360px;
+        justify-content: center;
+      }
+
+      .hero-visual img {
+        width: min(100%, 340px);
       }
 
       .section-heading {
@@ -769,6 +803,15 @@
       .thesis {
         font-size: clamp(2rem, 10vw, 3.3rem);
         text-align: left;
+      }
+
+      .thesis-layout {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .thesis-mark {
+        font-size: 6.5rem;
       }
 
       .quote-card {
@@ -836,7 +879,9 @@
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-inner">
         <div>
-          <h1 id="page-title">Youth Arts as Civic Infrastructure</h1>
+          <span class="hero-label">White paper</span>
+          <h1 id="page-title">Youth Arts as<br>Civic Infrastructure</h1>
+          <p class="hero-kicker">A Detroit Opportunity and Call to Action</p>
           <p class="hero-summary">A Detroit white paper on why youth arts should be recognized, measured, funded, and coordinated as civic and developmental infrastructure.</p>
           <div class="hero-details">
             <div><b>By:</b> Christian G. Stoehr, Grumpy Lemon Enterprises</div>
@@ -845,21 +890,20 @@
             <div><b>Version:</b> 1.0 | <b>Publication date:</b> July 6, 2026 | <b>DOI:</b> 10.5281/zenodo.21135526</div>
           </div>
           <div class="button-row">
-            <a class="button" data-track="download-white-paper" href="https://doi.org/10.5281/zenodo.21135526?utm_source=grumpylemon&utm_medium=landing_page&utm_campaign=youth_arts_white_paper">Download the white paper</a>
-            <a class="button secondary" data-track="view-doi-record" href="https://doi.org/10.5281/zenodo.21135526">View DOI record</a>
+            <a class="button" data-track="download-white-paper" href="https://doi.org/10.5281/zenodo.21135526?utm_source=grumpylemon&utm_medium=landing_page&utm_campaign=youth_arts_white_paper">Download the white paper<small>DOI: 10.5281/zenodo.21135526</small></a>
+            <a class="button secondary" data-track="view-doi-record" href="https://doi.org/10.5281/zenodo.21135526">View DOI record<small>10.5281/zenodo.21135526</small></a>
             <button class="button copy" type="button" data-copy-citation>Copy citation</button>
           </div>
         </div>
-        <aside class="hero-card" aria-label="Publication summary">
-          <img src="https://i0.wp.com/grumpylemon.com/wp-content/uploads/2020/04/cropped-FaviconLemon2.png?resize=150%2C150&ssl=1" alt="">
-          <h2>Evidence. Translation. Public value.</h2>
-          <p>This publication translates research, stakeholder insight, and Detroit field context into a cross-sector case for treating youth arts as infrastructure.</p>
-        </aside>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="assets/grumpy-hero-violin.png" alt="">
+        </div>
       </div>
     </section>
 
     <section class="band yellow" aria-label="Thesis">
-      <div class="shell">
+      <div class="shell thesis-layout">
+        <div class="thesis-mark" aria-hidden="true">“</div>
         <p class="thesis">Youth arts are not enrichment. They are civic and developmental infrastructure for the human capacities every sector already says young people need.</p>
       </div>
     </section>
@@ -879,26 +923,6 @@
             <p>Youth arts are often treated as enrichment, extracurricular activity, or optional cultural programming. This white paper argues that such labels misclassify their civic and developmental function. In Detroit, youth arts should be understood as infrastructure: a durable system of creative practice, skilled adults, relationship, belonging, cultural identity, access, public value, and repeated formation through making.</p>
             <p>Drawing on research across education, health, workforce development, youth development, arts learning, and community infrastructure, the paper makes a cross-sector case that sustained, relational, high-quality youth arts experiences help build capacities that every sector now says young people need: attention, emotional regulation, belonging, collaboration, confidence, communication, creative judgment, identity, public voice, adaptability, and future readiness.</p>
             <p>The central recommendation is that Detroit recognize, measure, fund, and coordinate youth arts as civic and developmental infrastructure. The goal is not for one organization to own the solution. The goal is to make the field visible, durable, equitable, and permanent.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="readers-title">
-      <div class="shell">
-        <h2 class="section-heading" id="readers-title"><span class="yellow-word">who should</span> <span class="black-word">READ IT</span></h2>
-        <div class="ideas" aria-label="Reader audiences">
-          <div class="idea yellow">
-            <div class="idea-title">Systems leaders</div>
-            <p>Education leaders, health and public health leaders, workforce and economic-development leaders, civic leaders, philanthropy, researchers, and policy intermediaries.</p>
-          </div>
-          <div class="idea cyan">
-            <div class="idea-title">Field partners</div>
-            <p>Youth-development organizations, arts and culture organizations, community-rooted providers, Detroit systems leaders, and coalition partners.</p>
-          </div>
-          <div class="idea coral">
-            <div class="idea-title">Detroit communities</div>
-            <p>Families, youth advocates, cultural institutions, and anyone working to make creative opportunity visible, coordinated, equitable, and durable.</p>
           </div>
         </div>
       </div>
