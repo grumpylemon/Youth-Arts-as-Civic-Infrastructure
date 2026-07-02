@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Youth Arts as Civic Infrastructure | Detroit White Paper</title>
+  <meta name="description" content="An evidence-based Detroit white paper by Christian G. Stoehr / Grumpy Lemon Enterprises, commissioned by Detroit Excellence in Youth Arts, arguing that youth arts are civic and developmental infrastructure.">
+  <meta property="og:title" content="Youth Arts as Civic Infrastructure">
+  <meta property="og:description" content="A Detroit white paper on why youth arts should be recognized, measured, funded, and coordinated as civic and developmental infrastructure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://doi.org/10.5281/zenodo.21135526">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --yellow: #f4c500;
+      --cyan: #32d6d2;
+      --coral: #ef5b5b;
+      --charcoal: #414142;
+      --dark: #050505;
+      --ink: #111111;
+      --muted: #4a5568;
+      --line: #dedede;
+      --soft: #f5f5f5;
+      --white: #ffffff;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Outfit, Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      line-height: 1.58;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.18em;
+    }
+
+    .topbar {
+      background: var(--charcoal);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .topbar-inner,
+    .nav-inner,
+    .shell {
+      width: min(100% - 44px, var(--max));
+      margin: 0 auto;
+    }
+
+    .topbar-inner {
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .socials,
+    .contact-mini {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .socials a,
+    .contact-mini a {
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .nav {
+      background: var(--white);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-inner {
+      min-height: 118px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 34px;
+    }
+
+    .brand {
+      width: 226px;
+      flex: 0 0 auto;
+    }
+
+    .brand img {
+      width: 226px;
+      height: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 31px;
+      color: var(--charcoal);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links a[aria-current="page"] {
+      color: var(--yellow);
+    }
+
+    .nav-caret {
+      color: var(--muted);
+      font-size: 11px;
+      margin-left: 4px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 650px;
+      overflow: hidden;
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.36;
+      background:
+        radial-gradient(circle at 74% 26%, rgba(244, 197, 0, 0.24), transparent 28%),
+        radial-gradient(circle at 84% 74%, rgba(50, 214, 210, 0.2), transparent 30%),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.52) 52%, rgba(0, 0, 0, 0.22) 100%),
+        url("https://static.wixstatic.com/media/dc8ff3_84327b3387704b74b543ed853cd8f30d~mv2.jpg/v1/fill/w_1440,h_751,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/dc8ff3_84327b3387704b74b543ed853cd8f30d~mv2.jpg") center right / cover;
+      filter: grayscale(1) contrast(1.08);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: 8%;
+      bottom: -86px;
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      background: var(--yellow);
+      opacity: 0.95;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: min(100% - 44px, var(--max));
+      min-height: 650px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(310px, 0.52fr);
+      gap: clamp(36px, 6vw, 90px);
+      align-items: center;
+      padding: 70px 0 82px;
+    }
+
+    .hero-inner > * {
+      min-width: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    .thesis {
+      margin-top: 0;
+      letter-spacing: 0;
+      line-height: 1.02;
+    }
+
+    h1 {
+      max-width: 780px;
+      margin-bottom: 22px;
+      font-size: clamp(4rem, 7.2vw, 7.45rem);
+      font-weight: 900;
+    }
+
+    .hero-summary {
+      max-width: 760px;
+      margin: 0 0 28px;
+      font-size: clamp(1.32rem, 2vw, 1.86rem);
+      font-weight: 600;
+      line-height: 1.38;
+    }
+
+    .hero-details {
+      display: grid;
+      gap: 8px;
+      max-width: 780px;
+      margin: 0 0 32px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+
+    .hero-details b {
+      color: var(--yellow);
+      font-weight: 900;
+    }
+
+    .button-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 60px;
+      padding: 17px 24px;
+      border: 2px solid var(--yellow);
+      background: var(--yellow);
+      color: var(--dark);
+      font-size: 0.94rem;
+      font-weight: 900;
+      line-height: 1;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(-2px);
+      background: #ffd529;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.52);
+    }
+
+    .button.secondary:hover,
+    .button.secondary:focus-visible {
+      border-color: var(--white);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .button.copy {
+      background: var(--white);
+      border-color: var(--white);
+      color: var(--dark);
+    }
+
+    .hero-card {
+      position: relative;
+      padding: 36px 32px;
+      color: var(--ink);
+      background: var(--white);
+      border-top: 14px solid var(--yellow);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
+    }
+
+    .hero-card img {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 24px;
+    }
+
+    .hero-card h2 {
+      margin-bottom: 14px;
+      font-size: 2.15rem;
+      font-weight: 900;
+    }
+
+    .hero-card p {
+      margin: 0;
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .band {
+      padding: clamp(64px, 8vw, 105px) 0;
+    }
+
+    .band.yellow {
+      background: var(--yellow);
+    }
+
+    .band.cyan {
+      background: var(--cyan);
+    }
+
+    .band.coral {
+      background: var(--coral);
+    }
+
+    .band.dark {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    .section-heading {
+      margin: 0 0 30px;
+      font-size: clamp(3rem, 5.6vw, 6.1rem);
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .section-heading .yellow-word {
+      color: var(--yellow);
+    }
+
+    .section-heading .black-word {
+      color: var(--ink);
+    }
+
+    .section-heading .white-word {
+      color: var(--white);
+    }
+
+    .section-heading.left {
+      max-width: 790px;
+      text-align: left;
+    }
+
+    .thesis {
+      max-width: 980px;
+      margin: 0 auto;
+      font-size: clamp(2.3rem, 4.8vw, 5.4rem);
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.42fr) minmax(0, 1fr);
+      gap: clamp(38px, 6vw, 76px);
+      align-items: start;
+    }
+
+    .quote-card {
+      padding: 42px 34px;
+      background: var(--yellow);
+      color: var(--ink);
+      font-size: clamp(1.25rem, 2vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .quote-mark {
+      display: block;
+      margin-bottom: 18px;
+      color: var(--white);
+      font-size: 7rem;
+      font-weight: 900;
+      line-height: 0.55;
+    }
+
+    .copy p {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .copy h3 {
+      margin: 34px 0 12px;
+      font-size: 2rem;
+      font-weight: 900;
+    }
+
+    .abstract {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .ideas {
+      display: grid;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.08);
+    }
+
+    .idea {
+      display: grid;
+      grid-template-columns: minmax(160px, 0.42fr) minmax(0, 1fr);
+      gap: 34px;
+      align-items: center;
+      min-height: 134px;
+      padding: 30px 38px;
+      background: var(--white);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .idea:last-child {
+      border-bottom: 0;
+    }
+
+    .idea.cyan {
+      background: var(--cyan);
+    }
+
+    .idea.coral {
+      background: var(--coral);
+    }
+
+    .idea.yellow {
+      background: var(--yellow);
+    }
+
+    .idea-title {
+      font-size: clamp(1.4rem, 2.2vw, 2.1rem);
+      font-weight: 900;
+      line-height: 1.08;
+    }
+
+    .idea p {
+      margin: 0;
+      font-weight: 650;
+      line-height: 1.42;
+    }
+
+    .detroit-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(310px, 0.46fr);
+      gap: clamp(34px, 6vw, 78px);
+      align-items: center;
+    }
+
+    .detroit-copy {
+      color: var(--white);
+      font-weight: 650;
+    }
+
+    .detroit-copy p {
+      margin: 0 0 20px;
+    }
+
+    .image-panel {
+      min-height: 400px;
+      overflow: hidden;
+      background: var(--dark);
+      box-shadow: 18px 18px 0 rgba(0, 0, 0, 0.16);
+    }
+
+    .image-panel img {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+      filter: grayscale(1) contrast(1.06);
+      opacity: 0.92;
+    }
+
+    .citation-grid {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.58fr) minmax(0, 1.1fr) minmax(220px, 0.58fr);
+      gap: 0;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    .citation-cell {
+      min-height: 210px;
+      padding: 36px;
+      border-right: 1px solid var(--line);
+    }
+
+    .citation-cell:last-child {
+      border-right: 0;
+    }
+
+    .icon-dot {
+      display: inline-grid;
+      place-items: center;
+      width: 66px;
+      height: 66px;
+      margin-bottom: 22px;
+      border-radius: 50%;
+      background: var(--yellow);
+      color: var(--ink);
+      font-size: 1.7rem;
+      font-weight: 900;
+    }
+
+    .citation-cell h3 {
+      margin: 0 0 12px;
+      font-size: 1.42rem;
+      font-weight: 900;
+    }
+
+    .citation-cell p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      font-weight: 650;
+      overflow-wrap: anywhere;
+    }
+
+    .doi-link {
+      color: #0a4f98;
+      font-weight: 900;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 34px;
+      margin-top: 58px;
+    }
+
+    .info-block {
+      padding: 10px 28px 12px 0;
+      border-right: 1px solid var(--line);
+    }
+
+    .info-block:last-child {
+      border-right: 0;
+    }
+
+    .info-block h3 {
+      margin: 0 0 12px;
+      font-size: 1.6rem;
+      font-weight: 900;
+    }
+
+    .info-block p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.98rem;
+      font-weight: 650;
+    }
+
+    .archive-strip {
+      padding: 28px 0;
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .archive-strip .shell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+      font-size: 1.22rem;
+      font-weight: 850;
+    }
+
+    .site-footer {
+      padding: 58px 0 38px;
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.7fr) minmax(220px, 0.7fr) minmax(260px, 0.7fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .footer-logo {
+      width: 235px;
+      height: auto;
+    }
+
+    .footer-socials {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-socials a {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      background: var(--yellow);
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 900;
+      text-decoration: none;
+    }
+
+    .footer-contact {
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .footer-contact a {
+      color: var(--white);
+    }
+
+    .copyright {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 30;
+      max-width: 320px;
+      padding: 16px 18px;
+      background: var(--dark);
+      color: var(--white);
+      box-shadow: 0 16px 44px rgba(0, 0, 0, 0.28);
+      font-weight: 800;
+      opacity: 0;
+      transform: translateY(18px);
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+
+    .toast.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1040px) {
+      .nav-inner {
+        align-items: flex-start;
+        padding: 22px 0;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+        gap: 16px 22px;
+      }
+
+      .hero-inner,
+      .about-grid,
+      .detroit-grid,
+      .citation-grid,
+      .info-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card {
+        max-width: 620px;
+      }
+
+      .citation-cell,
+      .info-block {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .citation-cell:last-child,
+      .info-block:last-child {
+        border-bottom: 0;
+      }
+
+      .footer-socials {
+        justify-content: flex-start;
+      }
+
+      .footer-contact {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 720px) {
+      body {
+        font-size: 16px;
+      }
+
+      .topbar-inner,
+      .nav-inner,
+      .shell,
+      .hero-inner {
+        width: min(100% - 28px, var(--max));
+      }
+
+      .topbar-inner {
+        display: grid;
+        justify-content: stretch;
+        gap: 8px;
+        padding: 9px 0;
+      }
+
+      .contact-mini {
+        gap: 10px;
+      }
+
+      .nav-inner {
+        min-height: auto;
+        display: grid;
+        gap: 20px;
+      }
+
+      .brand,
+      .brand img {
+        width: 190px;
+      }
+
+      .nav-links {
+        gap: 11px 16px;
+        font-size: 12px;
+      }
+
+      .hero,
+      .hero-inner {
+        min-height: auto;
+      }
+
+      .hero-inner {
+        padding: 58px 0 74px;
+      }
+
+      h1 {
+        font-size: clamp(2.55rem, 11.5vw, 3.15rem);
+        overflow-wrap: break-word;
+      }
+
+      .hero-summary {
+        font-size: 1.2rem;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .hero-card {
+        padding: 30px 24px;
+      }
+
+      .section-heading {
+        font-size: clamp(2.45rem, 13vw, 4rem);
+        text-align: left;
+      }
+
+      .thesis {
+        font-size: clamp(2rem, 10vw, 3.3rem);
+        text-align: left;
+      }
+
+      .quote-card {
+        padding: 34px 26px;
+      }
+
+      .idea {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 26px 24px;
+      }
+
+      .citation-cell {
+        min-height: auto;
+        padding: 28px 24px;
+      }
+
+      .archive-strip .shell {
+        display: grid;
+        font-size: 1rem;
+      }
+
+      .footer-logo {
+        width: 210px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <div class="socials" aria-label="Social links">
+          <a href="https://www.facebook.com/askgrumpylemon">f</a>
+          <a href="https://twitter.com/askgrumpylemon">x</a>
+          <a href="https://www.youtube.com/@grumpylemon">yt</a>
+          <a href="https://www.instagram.com/askgrumpylemon/">ig</a>
+          <a href="http://vimeo.com/showcase/christianstoehr">v</a>
+          <a href="https://www.linkedin.com/company/grumpylemon/">in</a>
+        </div>
+        <div class="contact-mini">
+          <a href="tel:+13102103662">(+1) 310-210-3662</a>
+          <a href="mailto:info@grumpylemon.com">info@grumpylemon.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="https://grumpylemon.com/" aria-label="Grumpy Lemon home">
+          <img src="https://i0.wp.com/grumpylemon.com/wp-content/uploads/2023/03/cropped-GL_Logo.png?w=1094&ssl=1" alt="Grumpy Lemon">
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="https://grumpylemon.com/">HOME</a>
+          <a href="https://grumpylemon.com/services/">we INNOVATE<span class="nav-caret">⌄</span></a>
+          <a href="https://grumpylemon.com/engagement/">we DRIVE<span class="nav-caret">⌄</span></a>
+          <a href="https://grumpylemon.com/vision/">we BELIEVE<span class="nav-caret">⌄</span></a>
+          <a href="#contact">weENGAGE<span class="nav-caret">⌄</span></a>
+          <a href="#paper" aria-current="page">WHITE PAPER</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="paper">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-inner">
+        <div>
+          <h1 id="page-title">Youth Arts as Civic Infrastructure</h1>
+          <p class="hero-summary">A Detroit white paper on why youth arts should be recognized, measured, funded, and coordinated as civic and developmental infrastructure.</p>
+          <div class="hero-details">
+            <div><b>By:</b> Christian G. Stoehr, Grumpy Lemon Enterprises</div>
+            <div><b>Commissioned by:</b> Detroit Excellence in Youth Arts</div>
+            <div><b>Supported by:</b> Connect Detroit, with additional funding from The Kresge Foundation</div>
+            <div><b>Version:</b> 1.0 | <b>Publication date:</b> July 6, 2026 | <b>DOI:</b> 10.5281/zenodo.21135526</div>
+          </div>
+          <div class="button-row">
+            <a class="button" data-track="download-white-paper" href="https://doi.org/10.5281/zenodo.21135526?utm_source=grumpylemon&utm_medium=landing_page&utm_campaign=youth_arts_white_paper">Download the white paper</a>
+            <a class="button secondary" data-track="view-doi-record" href="https://doi.org/10.5281/zenodo.21135526">View DOI record</a>
+            <button class="button copy" type="button" data-copy-citation>Copy citation</button>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Publication summary">
+          <img src="https://i0.wp.com/grumpylemon.com/wp-content/uploads/2020/04/cropped-FaviconLemon2.png?resize=150%2C150&ssl=1" alt="">
+          <h2>Evidence. Translation. Public value.</h2>
+          <p>This publication translates research, stakeholder insight, and Detroit field context into a cross-sector case for treating youth arts as infrastructure.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band yellow" aria-label="Thesis">
+      <div class="shell">
+        <p class="thesis">Youth arts are not enrichment. They are civic and developmental infrastructure for the human capacities every sector already says young people need.</p>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <blockquote class="quote-card">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          The goal is to make the field visible, durable, equitable, and permanent enough that youth arts access does not depend on luck, temporary projects, heroic individuals, or fragmented systems.
+        </blockquote>
+        <div class="copy">
+          <h2 class="section-heading left" id="about-title"><span class="yellow-word">about</span> <span class="black-word">the PAPER</span></h2>
+          <p><em>Youth Arts as Civic Infrastructure: A Detroit Opportunity and Call to Action</em> makes a cross-sector case that youth arts should not be treated as extra, optional, or only relevant to young people pursuing artistic careers. The paper argues that sustained, relational, high-quality youth arts experiences help young people build capacities tied to education, health, belonging, workforce readiness, civic identity, and equitable opportunity.</p>
+          <p>The white paper was prepared as an independent research and narrative synthesis by Grumpy Lemon Enterprises, commissioned by Detroit Excellence in Youth Arts, and supported by Connect Detroit, with additional funding from The Kresge Foundation.</p>
+          <h3>Abstract</h3>
+          <div class="abstract">
+            <p>Youth arts are often treated as enrichment, extracurricular activity, or optional cultural programming. This white paper argues that such labels misclassify their civic and developmental function. In Detroit, youth arts should be understood as infrastructure: a durable system of creative practice, skilled adults, relationship, belonging, cultural identity, access, public value, and repeated formation through making.</p>
+            <p>Drawing on research across education, health, workforce development, youth development, arts learning, and community infrastructure, the paper makes a cross-sector case that sustained, relational, high-quality youth arts experiences help build capacities that every sector now says young people need: attention, emotional regulation, belonging, collaboration, confidence, communication, creative judgment, identity, public voice, adaptability, and future readiness.</p>
+            <p>The central recommendation is that Detroit recognize, measure, fund, and coordinate youth arts as civic and developmental infrastructure. The goal is not for one organization to own the solution. The goal is to make the field visible, durable, equitable, and permanent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="readers-title">
+      <div class="shell">
+        <h2 class="section-heading" id="readers-title"><span class="yellow-word">who should</span> <span class="black-word">READ IT</span></h2>
+        <div class="ideas" aria-label="Reader audiences">
+          <div class="idea yellow">
+            <div class="idea-title">Systems leaders</div>
+            <p>Education leaders, health and public health leaders, workforce and economic-development leaders, civic leaders, philanthropy, researchers, and policy intermediaries.</p>
+          </div>
+          <div class="idea cyan">
+            <div class="idea-title">Field partners</div>
+            <p>Youth-development organizations, arts and culture organizations, community-rooted providers, Detroit systems leaders, and coalition partners.</p>
+          </div>
+          <div class="idea coral">
+            <div class="idea-title">Detroit communities</div>
+            <p>Families, youth advocates, cultural institutions, and anyone working to make creative opportunity visible, coordinated, equitable, and durable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="ideas-title">
+      <div class="shell">
+        <h2 class="section-heading" id="ideas-title"><span class="yellow-word">core</span> <span class="black-word">IDEAS</span></h2>
+        <div class="ideas">
+          <article class="idea cyan">
+            <div class="idea-title">Formal access is not functional access</div>
+            <p>A class, program listing, room, or public commitment matters, but it is not enough. Functional access means young people can actually participate in meaningful, sustained, culturally relevant, well-supported creative environments.</p>
+          </article>
+          <article class="idea coral">
+            <div class="idea-title">A space is not an outcome</div>
+            <p>A room is not a program. A stage is not a pathway. A public building without programming is not youth development. Youth capacity is built through skilled adults, repeated practice, materials, belonging, expectations, leadership, and continuity.</p>
+          </article>
+          <article class="idea yellow">
+            <div class="idea-title">The evidence exists. The translation has failed.</div>
+            <p>The case for youth arts does not suffer from an absence of evidence. It suffers from failed translation into the systems that determine what gets measured, funded, coordinated, and protected.</p>
+          </article>
+          <article class="idea">
+            <div class="idea-title">Luck is not infrastructure</div>
+            <p>When youth arts are fragmented, access depends on luck. Infrastructure means the system does not require extraordinary navigation for ordinary access.</p>
+          </article>
+          <article class="idea">
+            <div class="idea-title">Equity is design, not aspiration</div>
+            <p>Equity requires design choices: transportation, cost, disability access, language access, neighborhood proximity, culturally relevant programming, provider support, family navigation, youth voice, and data that reveals who is missing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band coral" aria-labelledby="detroit-title">
+      <div class="shell detroit-grid">
+        <div class="detroit-copy">
+          <h2 class="section-heading left" id="detroit-title"><span class="white-word">why</span> <span class="black-word">DETROIT</span></h2>
+          <p>Detroit has the history, cultural authority, local practice base, research partners, civic urgency, and community knowledge to model what it looks like when a city stops treating youth arts as optional and starts treating them as essential to how young people thrive.</p>
+          <p>Detroit is not starting from nothing. The city already has school-system restoration efforts, community-rooted providers, cultural institutions, youth systems planning, mapping efforts, workforce initiatives, and philanthropic investments. The opportunity is to make that infrastructure visible, measurable, coordinated, funded, and durable.</p>
+        </div>
+        <div class="image-panel">
+          <img src="https://i0.wp.com/grumpylemon.com/wp-content/uploads/2020/05/Entertainment-Montage.png?fit=2300%2C766&ssl=1" alt="Entertainment and production montage">
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="citation" aria-labelledby="citation-title">
+      <div class="shell">
+        <h2 class="section-heading" id="citation-title"><span class="yellow-word">citation</span> <span class="black-word">AND DOI</span></h2>
+        <div class="citation-grid">
+          <article class="citation-cell">
+            <span class="icon-dot" aria-hidden="true">DOI</span>
+            <h3>DOI</h3>
+            <p><a class="doi-link" href="https://doi.org/10.5281/zenodo.21135526">10.5281/zenodo.21135526</a></p>
+          </article>
+          <article class="citation-cell">
+            <span class="icon-dot" aria-hidden="true">“</span>
+            <h3>Recommended citation</h3>
+            <p id="citation-text">Stoehr, C. G. (2026). <em>Youth Arts as Civic Infrastructure: A Detroit Opportunity and Call to Action.</em> Grumpy Lemon Enterprises. Commissioned by Detroit Excellence in Youth Arts. https://doi.org/10.5281/zenodo.21135526.</p>
+          </article>
+          <article class="citation-cell">
+            <span class="icon-dot" aria-hidden="true">1</span>
+            <h3>Short citation</h3>
+            <p>Stoehr, <em>Youth Arts as Civic Infrastructure</em>, 2026.</p>
+          </article>
+        </div>
+
+        <div class="info-grid" id="contact">
+          <article class="info-block">
+            <h3>About the author</h3>
+            <p>Christian G. Stoehr is the founder of Grumpy Lemon Enterprises and a 14-time Emmy Award-winning director, writer, editor, producer, and narrative strategist with more than 20 years of experience translating complex ideas into clear, emotionally resonant public narratives.</p>
+            <p>For this white paper, Stoehr served as the independent writer, research lead, and narrative synthesis lead.</p>
+          </article>
+          <article class="info-block">
+            <h3>Commissioning and support</h3>
+            <p>This white paper was prepared as an independent research and narrative synthesis by Grumpy Lemon Enterprises, commissioned by Detroit Excellence in Youth Arts, and funded in part through a grant from The Kresge Foundation to Connect Detroit to support DEYA and the development of the Detroit Partnership for Arts Education.</p>
+            <p>The analysis, framing, and recommendations are presented under the independent author / publisher identity of Grumpy Lemon Enterprises.</p>
+          </article>
+          <article class="info-block">
+            <h3>Contact</h3>
+            <p>For interviews, briefings, presentations, or related inquiries, contact:</p>
+            <p><strong>Christian G. Stoehr</strong><br>Grumpy Lemon Enterprises<br><a class="doi-link" href="mailto:info@grumpylemon.com">info@grumpylemon.com</a><br><a class="doi-link" href="tel:+13102103662">(+1) 310-210-3662</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" aria-labelledby="review-title">
+      <div class="shell">
+        <h2 class="section-heading" id="review-title"><span class="yellow-word">review</span> <span class="white-word">STATUS</span></h2>
+        <div class="copy">
+          <p>This white paper has not undergone formal academic peer review. It was informed by stakeholder interviews, field insight, and cited research sources.</p>
+          <p>The analysis should not be read as an organizational position statement, a claim of ownership over the field, or an endorsement of any single institutional solution.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="archive-strip">
+      <div class="shell">
+        <span aria-hidden="true">▣</span>
+        <span>The official archived version of this white paper is available through Zenodo at <a href="https://doi.org/10.5281/zenodo.21135526">https://doi.org/10.5281/zenodo.21135526</a>.</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <img class="footer-logo" src="https://i0.wp.com/grumpylemon.com/wp-content/uploads/2023/03/cropped-GL_Logo.png?fit=300%2C98&ssl=1" alt="Grumpy Lemon">
+      <div class="footer-socials" aria-label="Social links">
+        <a href="https://www.facebook.com/askgrumpylemon">f</a>
+        <a href="https://twitter.com/askgrumpylemon">x</a>
+        <a href="https://www.youtube.com/@grumpylemon">yt</a>
+        <a href="http://vimeo.com/showcase/christianstoehr">v</a>
+        <a href="https://www.linkedin.com/company/grumpylemon/">in</a>
+        <a href="https://www.instagram.com/askgrumpylemon/">ig</a>
+      </div>
+      <div class="footer-contact">
+        <div>Rochester, Michigan, United States</div>
+        <div>Call Us Now: <a href="tel:+13102103662">+1 (310)210-3662</a></div>
+        <div>Email: <a href="mailto:info@grumpylemon.com">info@grumpylemon.com</a></div>
+      </div>
+    </div>
+    <div class="shell copyright">© 2026 All Rights Reserved. Grumpy Lemon Enterprises, Inc | <a href="https://grumpylemon.com/privacy-policy/">Privacy Policy</a></div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast>Citation copied.</div>
+
+  <script>
+    const citation = "Stoehr, C. G. (2026). Youth Arts as Civic Infrastructure: A Detroit Opportunity and Call to Action. Grumpy Lemon Enterprises. Commissioned by Detroit Excellence in Youth Arts. https://doi.org/10.5281/zenodo.21135526.";
+    const toast = document.querySelector("[data-toast]");
+
+    document.querySelector("[data-copy-citation]").addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(citation);
+      } catch (error) {
+        const helper = document.createElement("textarea");
+        helper.value = citation;
+        document.body.appendChild(helper);
+        helper.select();
+        document.execCommand("copy");
+        helper.remove();
+      }
+      toast.classList.add("visible");
+      window.setTimeout(function () {
+        toast.classList.remove("visible");
+      }, 2200);
+    });
+
+    document.querySelectorAll("[data-track]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: "white_paper_resource_click",
+          action: link.getAttribute("data-track"),
+          href: link.href
+        });
+      });
+    });
+  </script>
+</body>
+</html>
